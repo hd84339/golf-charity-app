@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-brand:   #22c55e;
+  --color-charity: #f59e0b;
+  --color-draw:    #6366f1;
+  --color-bg:      #0a0f0d;
+  --color-surface: #111916;
+  --color-border:  #1f2b22;
+  --color-text:    #e8f5eb;
+  --color-muted:   #6b7f70;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'DM Sans', sans-serif; background: var(--color-bg); color: var(--color-text); -webkit-font-smoothing: antialiased; }
+h1, h2, h3 { font-family: 'Playfair Display', serif; }
